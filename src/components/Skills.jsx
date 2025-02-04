@@ -1,40 +1,64 @@
-import React from 'react';
+import { motion } from "framer-motion"
 
 const Skills = () => {
   const skills = [
-    { name: 'HTML', level: 90, image: '/Skills/html5.png' },
-    { name: 'CSS', level: 85, image: '/Skills/css.png' },
-    { name: 'Tailwind CSS', level: 55, image: '/Skills/tailwind.webp' },
-    { name: 'JavaScript', level: 80, image: '/Skills/js.png' },
-    { name: 'jQuery', level: 60, image: '/Skills/jquery.png' },
-    { name: 'React', level: 50, image: '/Skills/react-logo.png' },
-    { name: 'Node.js', level: 77, image: '/Skills/Nodejs.png' },
-    { name: 'Express.js', level: 70, image: '/Skills/express-js.png' },
-    { name: 'MongoDB', level: 80, image: '/Skills/mngodb.webp' },
-    { name: 'Figma', level: 50, image: '/Skills/figma.png' },
-    { name: 'Python', level: 60, image: '/Skills/python.jpg' },
-    { name: 'GitHub', level: 80, image: '/Skills/GitHub.png' }
-  ];
+    { name: "HTML", level: 90, color: "#E34F26" },
+    { name: "CSS", level: 85, color: "#1572B6" },
+    { name: "JavaScript", level: 80, color: "#F7DF1E" },
+    { name: "React", level: 50, color: "#61DAFB" },
+    { name: "Node.js", level: 77, color: "#339933" },
+    { name: "MongoDB", level: 80, color: "#47A248" },
+    { name: "Python", level: 60, color: "#3776AB" },
+    { name: "GitHub", level: 80, color: "#181717" },
+    { name: "SEO", level: 65, color: "#00A36C" },
+    { name: "WordPress", level: 75, color: "#21759B" },
+    { name: "Hostinger", level: 70, color: "#673DE6" },
+    { name: "Tailwind", level: 55, color: "#06B6D4" },
+  ]
 
   return (
-    <section className="skills py-12 bg-gradient-to-r from-purple-400 via-pink-500 to-red-500" id="Skills">
-      <div className="max-w-6xl mx-auto px-4 py-4 rounded-lg bg-gray-200 shadow-lg">
-        <h2 className="text-3xl font-semibold mb-8 text-center text-black">Skills</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 justify-center">
+    <section className="Skills py-16 bg-gradient-to-br from-blue-900 via-blue-600 to-purple-700 " id="Skills">
+      <div className="max-w-7xl mx-auto px-4">
+        <motion.h2
+          initial={{ opacity: 0, y: -50 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="text-4xl font-bold mb-12 text-center text-[#Ffff]"
+        >
+          My Skills
+        </motion.h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {skills.map((skill, index) => (
-            <div key={index} className="p-6 bg-white rounded-lg shadow-lg text-center">
-              <img src={skill.image} alt={skill.name} className="w-12 h-12 mx-auto mb-4" />
-              <h3 className="text-xl font-semibold text-purple-700 mb-4">{skill.name}</h3>
-              <div className="w-full h-4 bg-gray-300 rounded-full mb-4">
-                <div className="bg-purple-700 h-full" style={{ width: `${skill.level}%` }}></div>
+            <motion.div
+              key={skill.name}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              className="bg-white rounded-lg shadow-lg overflow-hidden"
+            >
+              <div className="p-4">
+                <h3 className="text-xl font-semibold mb-2" style={{ color: skill.color }}>
+                  {skill.name}
+                </h3>
+                <div className="w-full bg-gray-200 rounded-full h-2.5 mb-4">
+                  <motion.div
+                    className="h-2.5 rounded-full"
+                    style={{ backgroundColor: skill.color }}
+                    initial={{ width: 0 }}
+                    animate={{ width: `${skill.level}%` }}
+                    transition={{ duration: 1, delay: index * 0.1 }}
+                  />
+                </div>
+                <p className="text-sm text-gray-600">Proficiency: {skill.level}%</p>
               </div>
-              <p className="text-sm text-gray-600">Skill Level: {skill.level}%</p>
-            </div>
+              <div className="h-1" style={{ backgroundColor: skill.color }} />
+            </motion.div>
           ))}
         </div>
       </div>
     </section>
-  );
-};
+  )
+}
 
-export default Skills;
+export default Skills
+
