@@ -3,11 +3,11 @@ import { Github, Linkedin, Instagram, Phone, Mail } from 'lucide-react';
 
 const Footer = () => {
   return (
-    <footer className="relative bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900">
+    <footer className="relative bg-gradient-to-br from-gray-900 via-gray-950 to-gray-900">
       {/* Enhanced decorative elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 w-96 h-96 bg-indigo-500 rounded-full opacity-10 blur-3xl animate-pulse"></div>
-        <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-violet-500 rounded-full opacity-10 blur-3xl animate-pulse"></div>
+        <div className="absolute -top-40 -right-40 w-96 h-96 bg-emerald-500 rounded-full opacity-10 blur-3xl animate-pulse"></div>
+        <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-emerald-500 rounded-full opacity-10 blur-3xl animate-pulse"></div>
         <div className="absolute top-1/2 left-1/2 w-64 h-64 bg-blue-500 rounded-full opacity-5 blur-2xl"></div>
       </div>
 
@@ -15,7 +15,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-16">
           {/* Enhanced Quick Links Section */}
           <div className="hidden md:block text-center md:text-left">
-            <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-violet-400 mb-8">
+            <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-emerald-400 mb-8">
               Navigation
             </h3>
             <ul className="space-y-4">
@@ -35,7 +35,7 @@ const Footer = () => {
 
           {/* Enhanced Connect Section */}
           <div className="text-center">
-            <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-indigo-400 mb-8">
+            <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-emerald-400 mb-8">
               Let's Connect
             </h3>
             <div className="flex justify-center space-x-8 mb-10">
@@ -75,7 +75,7 @@ const Footer = () => {
 
           {/* Enhanced Skills Section */}
           <div className="text-center md:text-right">
-            <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400 mb-8">
+            <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-emerald-400 mb-8">
               Tech Stack
             </h3>
             <div className="flex flex-wrap gap-3 justify-center md:justify-end">
@@ -104,7 +104,7 @@ const Footer = () => {
         <div className="mt-16 pt-8 border-t border-gray-700/30">
           <p className="text-center text-gray-400">
             © {new Date().getFullYear()}{" "}
-            <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-violet-400">
+            <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-emerald-400">
               Hemant Pandey
             </span>
             
